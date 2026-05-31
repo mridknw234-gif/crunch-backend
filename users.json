@@ -1,0 +1,12 @@
+{
+  "id_google_9921": {
+    "email": "user.one@gmail.com",
+    "provider": "Google",
+    "plan": "Free"
+  },
+  "id_apple_4832": {
+    "email": "dev.shark@icloud.com",
+    "provider": "Apple",
+    "plan": "Free"
+  }
+}
